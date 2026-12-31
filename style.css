@@ -13,7 +13,7 @@ body{
 	max-width: 70ch;
 	margin: 3rem auto;
 	line-height: 1.5;
-
+ padding: 0 1.25rem;
 }
 
 p{

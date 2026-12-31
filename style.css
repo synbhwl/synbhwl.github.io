@@ -13,7 +13,7 @@ body{
 	max-width: 70ch;
 	margin: 3rem auto;
 	line-height: 1.5;
- padding: 0 1.25rem;
+ padding: 0 1.5rem;
 }
 
 p{
@@ -30,7 +30,7 @@ h1{
 	text-align: center !important;
 	opacity: 75%;
 	font-size: 0.9rem;
-	margin: 0.5rem auto 2rem auto;
+	margin: 0.5rem auto 3rem auto;
 	max-width: 65ch;
 }
 
